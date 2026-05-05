@@ -280,3 +280,4 @@ Output goes to **`client/dist/`**. In production you would host those static fil
 ---
 
 If you share this repo with someone who only needs to **run** the app, send them **sections 5, 6, 7, and 8**. Developers will also use **sections 3, 4, 9, and 10**.
+
